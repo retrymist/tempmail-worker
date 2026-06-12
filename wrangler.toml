@@ -1,0 +1,7 @@
+name = "tempmail-yukaareum"
+main = "worker.js"
+compatibility_date = "2024-01-01"
+
+[[kv_namespaces]]
+binding = "TEMP_MAIL"
+id = "d6358c710e7c4c718a097969451ef2ad"
